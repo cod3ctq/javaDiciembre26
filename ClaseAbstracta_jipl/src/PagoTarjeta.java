@@ -6,10 +6,12 @@ import java.io.FileReader;
 public class PagoTarjeta extends MetodoPago {
 
     String numeroTarjeta;
-    String NIP;
+    String nip;
 
-    public PagoTarjeta (){
-
+    public PagoTarjeta(double montoporPagar, String numeroTarjeta, String nip) {
+        super(montoporPagar);
+        this.numeroTarjeta = numeroTarjeta;
+        this.nip = nip;
     }
 
     @Override
@@ -57,13 +59,11 @@ public class PagoTarjeta extends MetodoPago {
                     break; // Corta las iteraciones di ya encontre a la cuenta
 
                 }
-
-
             }
 
         } catch (Exception ex) {
             ex.printStackTrace();
         }
-        return NumeroCuenta;
+        return cuenta;
     }
 }
