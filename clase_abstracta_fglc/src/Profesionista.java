@@ -1,0 +1,66 @@
+//Clase abstracta : Clase comun que contiene al menos un metodo abstracto
+// Metodo abstracto : Metodo sin cuerpo /logica
+//No puede instanciarse -- no puedes crear objetos de esa misma clase
+
+public abstract class Profesionista {
+    String nombre;
+    String fechNac;
+    String carrera;
+    String cedula;
+
+    public Profesionista(){}
+
+    public Profesionista(String nombre, String fechNac, String carrera, String cedula) {
+        this.nombre = nombre;
+        this.fechNac = fechNac;
+        this.carrera = carrera;
+        this.cedula = cedula;
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public String getFechNac() {
+        return fechNac;
+    }
+
+    public void setFechNac(String fechNac) {
+        this.fechNac = fechNac;
+    }
+
+    public String getCarrera() {
+        return carrera;
+    }
+
+    public void setCarrera(String carrera) {
+        this.carrera = carrera;
+    }
+
+    public String getCedula() {
+        return cedula;
+    }
+
+    public void setCedula(String cedula) {
+        this.cedula = cedula;
+    }
+
+    @Override
+    public String toString() {
+        return "Profesionista{" +
+                "nombre='" + nombre + '\'' +
+                ", fechNac='" + fechNac + '\'' +
+                ", carrera='" + carrera + '\'' +
+                ", cedula='" + cedula + '\'' +
+                '}';
+    }
+    //COMO
+    public abstract void trabajar();
+
+
+
+}
